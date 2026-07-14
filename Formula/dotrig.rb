@@ -1,25 +1,25 @@
 class Dotrig < Formula
   desc "Workstation + agent control plane: canonical repo layout, Claude Code statusline, agent-shell token-hygiene hooks, AWS SSO helpers, and manifest-driven chezmoi symlink generation."
   homepage "https://github.com/jayantak/dotrig"
-  version "0.1.2"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jayantak/dotrig/releases/download/v0.1.2/dotrig-aarch64-apple-darwin.tar.xz"
-      sha256 "23d6fd3830f8f2d7d9a0016e618d170e0e843fa5cb407d00a0743f12b3e7a188"
+      url "https://github.com/jayantak/dotrig/releases/download/v0.2.0/dotrig-aarch64-apple-darwin.tar.xz"
+      sha256 "14e115973e95842c5b7d8fb87a69c5898f07704dfc72c8b2b8b399b73f6b6105"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jayantak/dotrig/releases/download/v0.1.2/dotrig-x86_64-apple-darwin.tar.xz"
-      sha256 "8ce2edae09fda9d16215906f237dbaf96d40b3a52ff9b8e97dd6e729425f69ca"
+      url "https://github.com/jayantak/dotrig/releases/download/v0.2.0/dotrig-x86_64-apple-darwin.tar.xz"
+      sha256 "df9dd6125d3801f65ba4ce49e3759e97bd85193ff655a804715bd1cbddc7d362"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jayantak/dotrig/releases/download/v0.1.2/dotrig-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "52579e1813af1104fd619fd45019f33800f0311b6919ddd349828dd712036123"
+      url "https://github.com/jayantak/dotrig/releases/download/v0.2.0/dotrig-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5cfc96c0967deb7364517fa421d999cb20ca0bf4b011bbb7a3c779a01d6b78ea"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jayantak/dotrig/releases/download/v0.1.2/dotrig-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c3d4600302afa66174450712ef7b71cac5ffed5d6afb397a6433b31b48e312c4"
+      url "https://github.com/jayantak/dotrig/releases/download/v0.2.0/dotrig-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d604ee4d2a09d353c17f90c47788434adf7663cb759a085cdbf68a3a1002d6c7"
     end
   end
   license "MIT"
